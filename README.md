@@ -30,6 +30,18 @@ It works on phones too, but a computer with a graphics card runs it best.
 - Many doors, the backs of buildings and most heights are estimates.
 - Most of the neighborhood around campus is made up.
 
+## Performance
+
+Measured in the browser on my laptop (Intel Iris Xe integrated graphics), in an 860 x 927 window, averaged over 2.5 to 4 seconds.
+
+| Version | Render size | Frames per second |
+|---|---|---|
+| First version, as it opened (4K on) | 3562 x 3839 | 3.6 |
+| First version, 4K off | 860 x 927 | 21.9 |
+| Current version, as it opens (4K off) | 860 x 927 | 44 |
+
+The first version drew about 3.7 million triangles a frame, and shadows were redrawn every other frame. The current one uses simpler cars, trees, ground and windows, and redraws shadows only when the view changes. 4K stays off on integrated graphics unless you turn it on.
+
 ## See something wrong?
 
 [Open an issue](https://github.com/PukarPuri17/mini-scsu/issues/new) and tell me which building and what to change. A photo you took yourself helps a lot.
